@@ -55,7 +55,7 @@ public:
         
         while ((pos = S1.find(delim)) != std::string::npos)
         {
-            sWord = S1.substr(0, pos); // store the word   
+            sWord = S1.substr(0, pos); 
             if (sWord != "")
             {
                 Counter++;
